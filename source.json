@@ -1,6 +1,11 @@
 {
   "owner": "subosito",
   "repo": "flutter-action",
-  "version": "",
-  "url": "https://github.com/subosito/flutter-action"
+  "version": "v2.24.0",
+  "commit_sha": "65e5822761c45b7f5db6a348c78e39e77e3ff2dc",
+  "url": "https://github.com/subosito/flutter-action",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2"
 }
